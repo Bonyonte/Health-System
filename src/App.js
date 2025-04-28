@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import './App.css';
 import { BrowserRouter as Router, Routes, Route, Link, useParams } from "react-router-dom";
 
 const App = () => {
